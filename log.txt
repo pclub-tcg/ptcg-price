@@ -1,0 +1,6 @@
+search fail ST11 17 HTTP Error 404: Not Found
+search fail ST20 35 HTTP Error 404: Not Found
+search fail ST28 4 HTTP Error 404: Not Found
+search fail PRB03 2 HTTP Error 404: Not Found
+candidate ids 5415 old cards 1599 skip 4918
+cards 1603 ja 1524 en 79 with A 1445 with PSA10 1342 {'http 404': 4, 'kept': 3122, 'not op card': 692, 'updated ja': 1524, 'common skipped': 143, 'no sales': 110, 'updated en': 79}
